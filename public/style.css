@@ -1,0 +1,9 @@
+body{font-family:system-ui,-apple-system,sans-serif;max-width:880px;margin:24px auto;padding:0 16px;color:#1a1a1a}
+nav a{margin-right:16px}
+.card{border:1px solid #ddd;border-radius:8px;padding:16px;margin:16px 0}
+.price{font-size:20px;font-weight:600}
+#result{white-space:pre-wrap;background:#f6f8fa;border:1px solid #e1e4e8;border-radius:6px;padding:12px;font:12px/1.4 ui-monospace,Menlo,monospace;max-height:600px;overflow:auto}
+.ok{color:#137333;font-weight:600}.err{color:#c5221f;font-weight:600}.warn{color:#b06000;font-weight:600}
+#summary{font-size:15px;margin:8px 0}
+button.secondary{padding:8px 14px;border-radius:6px;border:1px solid #888;background:#fff;cursor:pointer}
+code{background:#f1f1f1;padding:1px 4px;border-radius:3px}

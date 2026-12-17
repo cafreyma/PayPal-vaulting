@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>PayPal checkout demo</title>
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<nav><a href="/">1. One-time checkout</a><a href="/vault.html">2. Save PayPal with purchase</a></nav>
+<h1>One-time PayPal checkout</h1>
+<p>Follows <a href="https://developer.paypal.com/checkout/integrate">PayPal's quick start</a> (JS SDK v6): the server creates an order, the buyer approves it in PayPal, the server captures it.</p>
+<div class="card"><div>Demo item</div><div class="price">$10.00 USD</div>
+<div id="paypal-button-container"></div></div>
+<div id="summary"></div>
+<h3>Raw PayPal API calls</h3><div id="result">(none yet)</div>
+<script>window.FLOW = "checkout";</script>
+<script src="/app.js"></script>
+<script async src="https://www.sandbox.paypal.com/web-sdk/v6/core" onload="onPayPalWebSdkLoaded()"></script>
+</body></html>

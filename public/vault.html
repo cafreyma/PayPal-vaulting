@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Save PayPal with purchase</title>
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<nav><a href="/">1. One-time checkout</a><a href="/vault.html">2. Save PayPal with purchase</a></nav>
+<h1>Save PayPal with purchase (vault)</h1>
+<p>Follows <a href="https://developer.paypal.com/sdk/js/save-with-purchase/paypal">PayPal's save-with-purchase guide</a>: the order carries <code>payment_source.paypal.attributes.vault</code> with <code>store_in_vault: ON_SUCCESS</code>, so a successful capture also saves the buyer's PayPal account.</p>
+<div class="card"><div>Demo item</div><div class="price">$10.00 USD</div>
+<div id="paypal-button-container"></div></div>
+<div id="summary"></div>
+<div class="card" id="saved" hidden>
+  <div><b>Saved PayPal account</b></div>
+  <div>Vault id: <code id="vault-id"></code></div>
+  <div>Customer id: <code id="customer-id"></code></div>
+  <p><button class="secondary" id="charge-btn">Charge $10.00 to saved account (buyer not present)</button>
+     <button class="secondary" id="tokens-btn">List saved tokens for this customer</button></p>
+</div>
+<h3>Raw PayPal API calls</h3><div id="result">(none yet)</div>
+<script>window.FLOW = "vault";</script>
+<script src="/app.js"></script>
+<script async src="https://www.sandbox.paypal.com/web-sdk/v6/core" onload="onPayPalWebSdkLoaded()"></script>
+</body></html>

@@ -1,0 +1,32 @@
+{
+  "name": "paypal-vaulting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cafreyma/PayPal-vaulting.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/cafreyma/PayPal-vaulting/issues"
+  },
+  "homepage": "https://github.com/cafreyma/PayPal-vaulting#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
