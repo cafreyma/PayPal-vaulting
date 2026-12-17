@@ -78,7 +78,10 @@ async function checkout(key, buyer, flow) {
     if (!popup) throw new Error("PayPal popup did not open");
     await popup.waitForLoadState("domcontentloaded");
     await login(popup, buyer);
-    await popup.waitForTimeout(10000);
+    // Wait for the review page: the sign-in form goes away and a pay/confirm button appears.
+    await popup.waitForFunction(() => !document.querySelector("#password:not([type=hidden])")?.offsetParent
+      && [...document.querySelectorAll("button")].some(b => /^(pay|confirm and pay)$/i.test(b.innerText.trim())), null, { timeout: 45000 }).catch(() => {});
+    await popup.waitForTimeout(5000);
     r.reviewScreenshot = await shot(popup, `${key}-${tag}-b-paypal-review`);
     r.reviewText = await text(popup);
     const confirm = popup.getByRole("button", { name: /^pay$|confirm and pay|agree and pay|agree & pay|pay now|complete purchase|agree and continue|continue/i }).first();
